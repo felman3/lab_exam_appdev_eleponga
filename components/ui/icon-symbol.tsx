@@ -1,5 +1,3 @@
-// Fallback for using MaterialIcons on Android and web.
-
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import { SymbolWeight, SymbolViewProps } from 'expo-symbols';
 import { ComponentProps } from 'react';
@@ -18,6 +16,13 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'clock': 'access-time',
+  'checkmark.circle': 'check-circle',
+  'xmark.circle': 'cancel',
+  'graduationcap.fill': 'school',
+  'arrow.clockwise': 'refresh',
+  'note.text': 'assignment',
+  'doc.plaintext': 'article',
 } as IconMapping;
 
 /**
